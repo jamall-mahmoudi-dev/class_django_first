@@ -16,7 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from websit.views import test_new
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('test/', test_new, name='test'),
 ]
